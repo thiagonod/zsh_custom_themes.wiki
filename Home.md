@@ -1,4 +1,4 @@
-# Welcome to the zsh_custom_themes wiki!
+# Oh-My-Zsh custom themes
 
 ### ghost theme
 ![ghost theme](https://github.com/thiagonod/zsh_custom_themes/blob/master/imagens/terminal.png)
